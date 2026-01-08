@@ -1,0 +1,15 @@
+torch>=2.0.0
+torchvision
+torchaudio
+git+https://github.com/huggingface/diffusers
+transformers>=4.30.0
+accelerate>=0.20.0
+safetensors>=0.3.1
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+modelscope>=1.9.0
+gradio>=4.0.0
+pillow>=9.5.0
+numpy>=1.24.0
+opencv-python
+psutil
